@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: achivers-academy
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/v1/ready
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: SEED_DEMO
+        value: "false"
+      - key: QA_PREVIEW
+        value: "false"
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB
+        value: achivers_academy
+      - key: JWT_SECRET
+        sync: false
+      - key: ALLOWED_ORIGINS
+        value: ""

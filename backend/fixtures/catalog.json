@@ -1,0 +1,183 @@
+{
+  "subjects": [
+    {
+      "code": "CA",
+      "name": "Current Affairs",
+      "shortName": "Current Affairs",
+      "description": "Stay informed. Stay a step ahead.",
+      "icon": "newspaper",
+      "color": "blue",
+      "progress": 35,
+      "topics": [
+        "National & international events",
+        "Awards & honours",
+        "Sports & important days"
+      ]
+    },
+    {
+      "code": "POL",
+      "name": "Indian Constitution & Civics",
+      "shortName": "Indian Polity",
+      "description": "Understand the foundations of India.",
+      "icon": "landmark",
+      "color": "purple",
+      "progress": 68,
+      "topics": [
+        "The Constitution",
+        "Parliament & governance",
+        "Fundamental rights",
+        "Local self-government"
+      ]
+    },
+    {
+      "code": "HIS",
+      "name": "Indian History",
+      "shortName": "Indian History",
+      "description": "Connect the past with your future.",
+      "icon": "history",
+      "color": "amber",
+      "progress": 42,
+      "topics": [
+        "Ancient & medieval India",
+        "Modern India",
+        "Freedom movement",
+        "History of Maharashtra"
+      ]
+    },
+    {
+      "code": "GEO",
+      "name": "Geography",
+      "shortName": "Geography",
+      "description": "Explore India, Maharashtra & beyond.",
+      "icon": "globe",
+      "color": "green",
+      "progress": 24,
+      "topics": [
+        "Physical geography",
+        "Indian geography",
+        "Maharashtra geography",
+        "Climate & natural resources"
+      ]
+    },
+    {
+      "code": "ECO",
+      "name": "Indian Economy",
+      "shortName": "Indian Economy",
+      "description": "Make sense of a growing nation.",
+      "icon": "chart",
+      "color": "teal",
+      "progress": 18,
+      "topics": [
+        "Basic economic concepts",
+        "Banking & money",
+        "Agriculture & industry",
+        "Planning & development"
+      ]
+    },
+    {
+      "code": "GS1",
+      "name": "General Science I",
+      "shortName": "General Science I",
+      "description": "Physics & chemistry, made clearer.",
+      "icon": "atom",
+      "color": "indigo",
+      "progress": 56,
+      "topics": [
+        "Units & measurements",
+        "Force, energy & motion",
+        "Matter & reactions",
+        "Acids, bases & salts"
+      ]
+    },
+    {
+      "code": "GS2",
+      "name": "General Science II",
+      "shortName": "General Science II",
+      "description": "Biology, hygiene & public health.",
+      "icon": "leaf",
+      "color": "rose",
+      "progress": 31,
+      "topics": [
+        "Cell biology",
+        "Human physiology",
+        "Environment",
+        "Hygiene & public health"
+      ]
+    },
+    {
+      "code": "MAT",
+      "name": "Intelligence & Mathematics",
+      "shortName": "Reasoning & Mathematics",
+      "description": "Build a sharper problem-solving mind.",
+      "icon": "brain",
+      "color": "orange",
+      "progress": 12,
+      "topics": [
+        "Number systems",
+        "Percentages & ratios",
+        "Logical reasoning",
+        "Data interpretation"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "id": "ca",
+      "title": "Current Affairs",
+      "type": "practice",
+      "subject": "CA"
+    },
+    {
+      "id": "pol",
+      "title": "Indian Constitution & Civics",
+      "type": "practice",
+      "subject": "POL"
+    },
+    {
+      "id": "his",
+      "title": "Indian History",
+      "type": "practice",
+      "subject": "HIS"
+    },
+    {
+      "id": "geo",
+      "title": "Geography",
+      "type": "practice",
+      "subject": "GEO"
+    },
+    {
+      "id": "eco",
+      "title": "Indian Economy",
+      "type": "practice",
+      "subject": "ECO"
+    },
+    {
+      "id": "gs1",
+      "title": "General Science I",
+      "type": "practice",
+      "subject": "GS1"
+    },
+    {
+      "id": "gs2",
+      "title": "General Science II",
+      "type": "practice",
+      "subject": "GS2"
+    },
+    {
+      "id": "mat",
+      "title": "Intelligence & Mathematics",
+      "type": "practice",
+      "subject": "MAT"
+    },
+    {
+      "id": "mock-01",
+      "title": "Full-length Mock Test 01",
+      "type": "mock"
+    },
+    {
+      "id": "mock-02",
+      "title": "Full-length Mock Test 02",
+      "type": "mock"
+    }
+  ]
+}

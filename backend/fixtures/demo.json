@@ -1,0 +1,731 @@
+{
+  "subjects": [
+    {
+      "code": "CA",
+      "name": "Current Affairs",
+      "shortName": "Current Affairs",
+      "description": "Stay informed. Stay a step ahead.",
+      "icon": "newspaper",
+      "color": "blue",
+      "progress": 35,
+      "topics": [
+        "National & international events",
+        "Awards & honours",
+        "Sports & important days"
+      ]
+    },
+    {
+      "code": "POL",
+      "name": "Indian Constitution & Civics",
+      "shortName": "Indian Polity",
+      "description": "Understand the foundations of India.",
+      "icon": "landmark",
+      "color": "purple",
+      "progress": 68,
+      "topics": [
+        "The Constitution",
+        "Parliament & governance",
+        "Fundamental rights",
+        "Local self-government"
+      ]
+    },
+    {
+      "code": "HIS",
+      "name": "Indian History",
+      "shortName": "Indian History",
+      "description": "Connect the past with your future.",
+      "icon": "history",
+      "color": "amber",
+      "progress": 42,
+      "topics": [
+        "Ancient & medieval India",
+        "Modern India",
+        "Freedom movement",
+        "History of Maharashtra"
+      ]
+    },
+    {
+      "code": "GEO",
+      "name": "Geography",
+      "shortName": "Geography",
+      "description": "Explore India, Maharashtra & beyond.",
+      "icon": "globe",
+      "color": "green",
+      "progress": 24,
+      "topics": [
+        "Physical geography",
+        "Indian geography",
+        "Maharashtra geography",
+        "Climate & natural resources"
+      ]
+    },
+    {
+      "code": "ECO",
+      "name": "Indian Economy",
+      "shortName": "Indian Economy",
+      "description": "Make sense of a growing nation.",
+      "icon": "chart",
+      "color": "teal",
+      "progress": 18,
+      "topics": [
+        "Basic economic concepts",
+        "Banking & money",
+        "Agriculture & industry",
+        "Planning & development"
+      ]
+    },
+    {
+      "code": "GS1",
+      "name": "General Science I",
+      "shortName": "General Science I",
+      "description": "Physics & chemistry, made clearer.",
+      "icon": "atom",
+      "color": "indigo",
+      "progress": 56,
+      "topics": [
+        "Units & measurements",
+        "Force, energy & motion",
+        "Matter & reactions",
+        "Acids, bases & salts"
+      ]
+    },
+    {
+      "code": "GS2",
+      "name": "General Science II",
+      "shortName": "General Science II",
+      "description": "Biology, hygiene & public health.",
+      "icon": "leaf",
+      "color": "rose",
+      "progress": 31,
+      "topics": [
+        "Cell biology",
+        "Human physiology",
+        "Environment",
+        "Hygiene & public health"
+      ]
+    },
+    {
+      "code": "MAT",
+      "name": "Intelligence & Mathematics",
+      "shortName": "Reasoning & Mathematics",
+      "description": "Build a sharper problem-solving mind.",
+      "icon": "brain",
+      "color": "orange",
+      "progress": 12,
+      "topics": [
+        "Number systems",
+        "Percentages & ratios",
+        "Logical reasoning",
+        "Data interpretation"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "id": "ca",
+      "title": "Current Affairs",
+      "type": "practice",
+      "subject": "CA"
+    },
+    {
+      "id": "pol",
+      "title": "Indian Constitution & Civics",
+      "type": "practice",
+      "subject": "POL"
+    },
+    {
+      "id": "his",
+      "title": "Indian History",
+      "type": "practice",
+      "subject": "HIS"
+    },
+    {
+      "id": "geo",
+      "title": "Geography",
+      "type": "practice",
+      "subject": "GEO"
+    },
+    {
+      "id": "eco",
+      "title": "Indian Economy",
+      "type": "practice",
+      "subject": "ECO"
+    },
+    {
+      "id": "gs1",
+      "title": "General Science I",
+      "type": "practice",
+      "subject": "GS1"
+    },
+    {
+      "id": "gs2",
+      "title": "General Science II",
+      "type": "practice",
+      "subject": "GS2"
+    },
+    {
+      "id": "mat",
+      "title": "Intelligence & Mathematics",
+      "type": "practice",
+      "subject": "MAT"
+    },
+    {
+      "id": "mock-01",
+      "title": "Full-length Mock Test 01",
+      "type": "mock"
+    },
+    {
+      "id": "mock-02",
+      "title": "Full-length Mock Test 02",
+      "type": "mock"
+    }
+  ],
+  "students": [
+    {
+      "id": "ST001",
+      "name": "Prerana Patil",
+      "username": "prerana.patil",
+      "initials": "PP",
+      "joined": "2026-10-01",
+      "expires": "2026-12-31",
+      "status": "Active",
+      "attempts": 6,
+      "average": 66.1,
+      "color": "purple"
+    },
+    {
+      "id": "ST002",
+      "name": "Aditi Deshmukh",
+      "username": "aditi.d",
+      "initials": "AD",
+      "joined": "2026-10-04",
+      "expires": "2026-12-04",
+      "status": "Active",
+      "attempts": 9,
+      "average": 78.5,
+      "color": "green"
+    },
+    {
+      "id": "ST003",
+      "name": "Rohit Jadhav",
+      "username": "rohit.j",
+      "initials": "RJ",
+      "joined": "2026-09-15",
+      "expires": "2026-11-20",
+      "status": "Expired",
+      "attempts": 4,
+      "average": 57.8,
+      "color": "blue"
+    },
+    {
+      "id": "ST004",
+      "name": "Sneha Pawar",
+      "username": "sneha.p",
+      "initials": "SP",
+      "joined": "2026-10-12",
+      "expires": "2027-01-12",
+      "status": "Active",
+      "attempts": 8,
+      "average": 73.2,
+      "color": "rose"
+    },
+    {
+      "id": "ST005",
+      "name": "Omkar Shinde",
+      "username": "omkar.s",
+      "initials": "OS",
+      "joined": "2026-10-16",
+      "expires": "2026-12-16",
+      "status": "Suspended",
+      "attempts": 2,
+      "average": 48.5,
+      "color": "amber"
+    },
+    {
+      "id": "ST006",
+      "name": "Sakshi Kulkarni",
+      "username": "sakshi.k",
+      "initials": "SK",
+      "joined": "2026-10-20",
+      "expires": "2026-11-30",
+      "status": "Active",
+      "attempts": 7,
+      "average": 81,
+      "color": "teal"
+    },
+    {
+      "id": "ST007",
+      "name": "Neha More",
+      "username": "neha.m",
+      "initials": "NM",
+      "joined": "2026-11-01",
+      "expires": "2027-02-01",
+      "status": "Active",
+      "attempts": 3,
+      "average": 63.5,
+      "color": "indigo"
+    },
+    {
+      "id": "ST008",
+      "name": "Akash Patil",
+      "username": "akash.p",
+      "initials": "AP",
+      "joined": "2026-10-05",
+      "expires": "2026-11-05",
+      "status": "Expired",
+      "attempts": 5,
+      "average": 59.2,
+      "color": "orange"
+    }
+  ],
+  "questions": [
+    {
+      "id": "POL1",
+      "subject": "POL",
+      "topic": "Fundamental Rights",
+      "question": "Which part of the Constitution of India contains the Fundamental Rights?",
+      "options": [
+        "Part I",
+        "Part II",
+        "Part III",
+        "Part IV"
+      ],
+      "answer": 2,
+      "explanation": "Part III of the Indian Constitution sets out the Fundamental Rights, in Articles 12 to 35."
+    },
+    {
+      "id": "POL2",
+      "subject": "POL",
+      "topic": "The Constitution",
+      "question": "The Preamble describes India as a sovereign, socialist, secular, democratic ________.",
+      "options": [
+        "Federation",
+        "Republic",
+        "Union territory",
+        "Monarchy"
+      ],
+      "answer": 1,
+      "explanation": "The Preamble describes India as a sovereign socialist secular democratic republic."
+    },
+    {
+      "id": "POL3",
+      "subject": "POL",
+      "topic": "Local Self-Government",
+      "question": "The 73rd Constitutional Amendment is primarily associated with which institution?",
+      "options": [
+        "Panchayati Raj institutions",
+        "The Supreme Court",
+        "The Election Commission",
+        "Municipal corporations"
+      ],
+      "answer": 0,
+      "explanation": "The 73rd Amendment gave constitutional status to Panchayati Raj institutions. The 74th Amendment concerns urban local bodies."
+    },
+    {
+      "id": "POL4",
+      "subject": "POL",
+      "topic": "Parliament",
+      "question": "Which of the following is the lower house of the Parliament of India?",
+      "options": [
+        "Rajya Sabha",
+        "Vidhan Parishad",
+        "Lok Sabha",
+        "Gram Sabha"
+      ],
+      "answer": 2,
+      "explanation": "The Lok Sabha, or House of the People, is the lower house of Parliament."
+    },
+    {
+      "id": "CA1",
+      "subject": "CA",
+      "topic": "International Organisations",
+      "question": "Which international organisation publishes the Human Development Report?",
+      "options": [
+        "UNESCO",
+        "UNDP",
+        "WHO",
+        "WTO"
+      ],
+      "answer": 1,
+      "explanation": "The United Nations Development Programme publishes the Human Development Report."
+    },
+    {
+      "id": "CA2",
+      "subject": "CA",
+      "topic": "Important Days",
+      "question": "World Environment Day is observed on which date each year?",
+      "options": [
+        "22 April",
+        "5 June",
+        "16 September",
+        "10 December"
+      ],
+      "answer": 1,
+      "explanation": "World Environment Day is observed annually on 5 June."
+    },
+    {
+      "id": "CA3",
+      "subject": "CA",
+      "topic": "International Organisations",
+      "question": "Where is the headquarters of the United Nations located?",
+      "options": [
+        "Geneva",
+        "Paris",
+        "New York",
+        "Vienna"
+      ],
+      "answer": 2,
+      "explanation": "The headquarters of the United Nations is in New York City, United States."
+    },
+    {
+      "id": "CA4",
+      "subject": "CA",
+      "topic": "Awards & Honours",
+      "question": "Which is India’s highest civilian award?",
+      "options": [
+        "Padma Shri",
+        "Padma Bhushan",
+        "Padma Vibhushan",
+        "Bharat Ratna"
+      ],
+      "answer": 3,
+      "explanation": "The Bharat Ratna is India’s highest civilian award."
+    },
+    {
+      "id": "HIS1",
+      "subject": "HIS",
+      "topic": "Freedom Movement",
+      "question": "In which year was the Quit India Movement launched?",
+      "options": [
+        "1919",
+        "1930",
+        "1942",
+        "1947"
+      ],
+      "answer": 2,
+      "explanation": "The Quit India Movement was launched in August 1942."
+    },
+    {
+      "id": "HIS2",
+      "subject": "HIS",
+      "topic": "History of Maharashtra",
+      "question": "Chhatrapati Shivaji Maharaj was crowned at which fort in 1674?",
+      "options": [
+        "Sinhagad",
+        "Raigad",
+        "Pratapgad",
+        "Shivneri"
+      ],
+      "answer": 1,
+      "explanation": "Shivaji Maharaj’s coronation took place at Raigad Fort in 1674."
+    },
+    {
+      "id": "HIS3",
+      "subject": "HIS",
+      "topic": "Ancient India",
+      "question": "The Great Stupa at Sanchi is primarily associated with which religion?",
+      "options": [
+        "Jainism",
+        "Buddhism",
+        "Sikhism",
+        "Zoroastrianism"
+      ],
+      "answer": 1,
+      "explanation": "Sanchi is an important Buddhist site, known for its stupas and gateways."
+    },
+    {
+      "id": "HIS4",
+      "subject": "HIS",
+      "topic": "Social Reform",
+      "question": "Who, along with Jyotirao Phule, pioneered girls’ education in Pune in the nineteenth century?",
+      "options": [
+        "Savitribai Phule",
+        "Annie Besant",
+        "Sarojini Naidu",
+        "Kasturba Gandhi"
+      ],
+      "answer": 0,
+      "explanation": "Savitribai Phule and Jyotirao Phule opened a school for girls in Pune in 1848."
+    },
+    {
+      "id": "GEO1",
+      "subject": "GEO",
+      "topic": "Maharashtra Geography",
+      "question": "The Western Ghats are also known by which name in Maharashtra?",
+      "options": [
+        "Aravalli",
+        "Sahyadri",
+        "Vindhya",
+        "Satpura"
+      ],
+      "answer": 1,
+      "explanation": "The Western Ghats are commonly called the Sahyadri in Maharashtra."
+    },
+    {
+      "id": "GEO2",
+      "subject": "GEO",
+      "topic": "Indian Geography",
+      "question": "Which imaginary line passes through the central part of India?",
+      "options": [
+        "Equator",
+        "Tropic of Capricorn",
+        "Tropic of Cancer",
+        "Arctic Circle"
+      ],
+      "answer": 2,
+      "explanation": "The Tropic of Cancer, approximately 23.5° north latitude, passes through India."
+    },
+    {
+      "id": "GEO3",
+      "subject": "GEO",
+      "topic": "Rivers",
+      "question": "Which river originates near Trimbakeshwar in Maharashtra?",
+      "options": [
+        "Narmada",
+        "Godavari",
+        "Mahanadi",
+        "Yamuna"
+      ],
+      "answer": 1,
+      "explanation": "The Godavari originates near Trimbakeshwar in Nashik district, Maharashtra."
+    },
+    {
+      "id": "GEO4",
+      "subject": "GEO",
+      "topic": "Physical Geography",
+      "question": "Which type of soil is especially associated with cotton cultivation in the Deccan Plateau?",
+      "options": [
+        "Laterite soil",
+        "Desert soil",
+        "Black soil",
+        "Mountain soil"
+      ],
+      "answer": 2,
+      "explanation": "Black soil retains moisture and is well suited to cotton cultivation."
+    },
+    {
+      "id": "ECO1",
+      "subject": "ECO",
+      "topic": "Banking",
+      "question": "Which institution is the central bank of India?",
+      "options": [
+        "State Bank of India",
+        "Reserve Bank of India",
+        "NABARD",
+        "SEBI"
+      ],
+      "answer": 1,
+      "explanation": "The Reserve Bank of India is India’s central bank."
+    },
+    {
+      "id": "ECO2",
+      "subject": "ECO",
+      "topic": "Basic Economic Concepts",
+      "question": "GDP stands for which of the following?",
+      "options": [
+        "General Domestic Price",
+        "Gross Domestic Product",
+        "Global Development Plan",
+        "Gross Development Price"
+      ],
+      "answer": 1,
+      "explanation": "Gross Domestic Product measures the value of final goods and services produced within a country over a period."
+    },
+    {
+      "id": "ECO3",
+      "subject": "ECO",
+      "topic": "Sectors of the Economy",
+      "question": "Agriculture is generally classified under which sector of the economy?",
+      "options": [
+        "Primary",
+        "Secondary",
+        "Tertiary",
+        "Quaternary"
+      ],
+      "answer": 0,
+      "explanation": "Agriculture and other activities involving natural resources belong to the primary sector."
+    },
+    {
+      "id": "ECO4",
+      "subject": "ECO",
+      "topic": "Money & Prices",
+      "question": "A sustained rise in the general price level of goods and services is called what?",
+      "options": [
+        "Deflation",
+        "Depreciation",
+        "Inflation",
+        "Disinvestment"
+      ],
+      "answer": 2,
+      "explanation": "Inflation is a sustained rise in the general price level."
+    },
+    {
+      "id": "GS11",
+      "subject": "GS1",
+      "topic": "Units & Measurements",
+      "question": "What is the SI unit of force?",
+      "options": [
+        "Joule",
+        "Newton",
+        "Watt",
+        "Pascal"
+      ],
+      "answer": 1,
+      "explanation": "The newton (N) is the SI unit of force. One newton equals one kilogram metre per second squared."
+    },
+    {
+      "id": "GS12",
+      "subject": "GS1",
+      "topic": "Chemistry",
+      "question": "A neutral aqueous solution at 25°C has a pH of approximately what value?",
+      "options": [
+        "0",
+        "3",
+        "7",
+        "14"
+      ],
+      "answer": 2,
+      "explanation": "A neutral aqueous solution at 25°C has a pH of approximately 7."
+    },
+    {
+      "id": "GS13",
+      "subject": "GS1",
+      "topic": "Energy",
+      "question": "Which form of energy is stored in a stretched spring?",
+      "options": [
+        "Chemical energy",
+        "Elastic potential energy",
+        "Nuclear energy",
+        "Sound energy"
+      ],
+      "answer": 1,
+      "explanation": "A spring stores elastic potential energy when it is stretched or compressed."
+    },
+    {
+      "id": "GS14",
+      "subject": "GS1",
+      "topic": "Matter",
+      "question": "What is the chemical symbol for sodium?",
+      "options": [
+        "S",
+        "So",
+        "Na",
+        "N"
+      ],
+      "answer": 2,
+      "explanation": "Sodium has the symbol Na, derived from the Latin name natrium."
+    },
+    {
+      "id": "GS21",
+      "subject": "GS2",
+      "topic": "Cell Biology",
+      "question": "Which structure is often called the powerhouse of the cell?",
+      "options": [
+        "Ribosome",
+        "Mitochondrion",
+        "Nucleus",
+        "Golgi apparatus"
+      ],
+      "answer": 1,
+      "explanation": "Mitochondria generate most of a cell’s ATP through cellular respiration."
+    },
+    {
+      "id": "GS22",
+      "subject": "GS2",
+      "topic": "Human Physiology",
+      "question": "Which component of blood is primarily responsible for transporting oxygen?",
+      "options": [
+        "Platelets",
+        "Plasma proteins",
+        "Red blood cells",
+        "White blood cells"
+      ],
+      "answer": 2,
+      "explanation": "Red blood cells contain haemoglobin, which carries oxygen."
+    },
+    {
+      "id": "GS23",
+      "subject": "GS2",
+      "topic": "Biology",
+      "question": "Which pigment gives green leaves their colour and absorbs light for photosynthesis?",
+      "options": [
+        "Haemoglobin",
+        "Melanin",
+        "Chlorophyll",
+        "Keratin"
+      ],
+      "answer": 2,
+      "explanation": "Chlorophyll absorbs light used in photosynthesis and gives leaves their green colour."
+    },
+    {
+      "id": "GS24",
+      "subject": "GS2",
+      "topic": "Environment",
+      "question": "Which of the following is a biodegradable material?",
+      "options": [
+        "Glass bottle",
+        "Plastic bag",
+        "Banana peel",
+        "Aluminium can"
+      ],
+      "answer": 2,
+      "explanation": "A banana peel can be broken down by biological processes and is biodegradable."
+    },
+    {
+      "id": "MAT1",
+      "subject": "MAT",
+      "topic": "Percentages",
+      "question": "A student answers 80 questions correctly out of 100. What percentage of questions did the student answer correctly?",
+      "options": [
+        "60%",
+        "75%",
+        "80%",
+        "85%"
+      ],
+      "answer": 2,
+      "explanation": "80 ÷ 100 × 100 = 80%."
+    },
+    {
+      "id": "MAT2",
+      "subject": "MAT",
+      "topic": "Number Series",
+      "question": "Find the next number in the series: 3, 6, 12, 24, __.",
+      "options": [
+        "30",
+        "36",
+        "42",
+        "48"
+      ],
+      "answer": 3,
+      "explanation": "Each number is double the preceding number. Therefore 24 × 2 = 48."
+    },
+    {
+      "id": "MAT3",
+      "subject": "MAT",
+      "topic": "Ratios",
+      "question": "The ratio of boys to girls in a class is 2:3. If the class has 40 students, how many are girls?",
+      "options": [
+        "16",
+        "20",
+        "24",
+        "28"
+      ],
+      "answer": 2,
+      "explanation": "There are 5 ratio parts. Girls account for 3/5 × 40 = 24 students."
+    },
+    {
+      "id": "MAT4",
+      "subject": "MAT",
+      "topic": "Averages",
+      "question": "What is the arithmetic mean of 10, 15, 20, 25 and 30?",
+      "options": [
+        "18",
+        "20",
+        "22",
+        "25"
+      ],
+      "answer": 1,
+      "explanation": "(10 + 15 + 20 + 25 + 30) ÷ 5 = 100 ÷ 5 = 20."
+    }
+  ]
+}

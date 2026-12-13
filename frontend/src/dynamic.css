@@ -1,0 +1,151 @@
+.password-page {
+  max-width: 570px;
+  margin: 55px auto;
+  padding: 25px;
+}
+.password-page > .brand {
+  margin-bottom: 35px;
+}
+.password-page h1 {
+  font-size: 2.1rem;
+  line-height: 1.1;
+  color: #294964;
+  margin: 20px 0 13px;
+}
+.password-page .settings-panel > p {
+  color: #6a7b8c;
+  font-size: 0.875rem;
+}
+.credential-box {
+  padding: 20px;
+  border-radius: 8px;
+  background: #f1f6fa;
+  margin: 24px 0;
+  display: grid;
+  gap: 18px;
+}
+.credential-box label {
+  display: grid;
+  gap: 8px;
+  color: #65798b;
+  font-size: 0.875rem;
+}
+.credential-box input {
+  width: 100%;
+  border: 1px solid #d8e3ec;
+  border-radius: 6px;
+  padding: 12px;
+  font-family: ui-monospace, monospace;
+  font-size: 0.875rem;
+  background: #fff;
+  color: #284761;
+}
+.student-attempt-list {
+  margin-top: 30px;
+  padding-top: 24px;
+  border-top: 1px solid #e6e9ed;
+}
+.student-attempt-list h3 {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #365470;
+  margin-bottom: 15px;
+}
+.student-attempt-list > p {
+  font-size: 0.875rem;
+  line-height: 1.8;
+}
+.test-picker {
+  display: grid;
+  gap: 7px;
+  margin: 23px 0;
+  max-height: 52vh;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+.test-picker > .toolbar-group {
+  padding-bottom: 12px;
+}
+.test-picker-row {
+  display: flex;
+  gap: 13px;
+  align-items: flex-start;
+  padding: 15px;
+  border: 1px solid #e6ebf0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.test-picker-row:has(input:checked) {
+  border-color: #a7bdce;
+  background: #f1f6fa;
+}
+.test-picker-row > input {
+  accent-color: #16344f;
+  flex-shrink: 0;
+  margin: 5px 0;
+  width: 16px;
+  height: 16px;
+}
+.test-picker-row > span {
+  display: grid;
+  gap: 7px;
+  align-items: start;
+  justify-items: start;
+}
+.test-picker-row strong {
+  font-size: 0.875rem;
+  line-height: 1.8;
+  font-weight: 500;
+  color: #536d83;
+}
+.test-picker-row small {
+  font-size: 0.75rem;
+  color: #7b90a2;
+}
+.question-preview-stem + .preview-answer-options .badge {
+  margin-left: auto;
+}
+.exam-sidebar > .notice {
+  margin: 0 0 17px;
+  flex-wrap: wrap;
+  font-size: 0.8125rem;
+}
+.exam-sidebar > .notice .button {
+  width: 100%;
+}
+.auth-story-footer {
+  line-height: 1.8;
+}
+.form-stack textarea {
+  resize: vertical;
+}
+.line-chart,
+.weekly-chart {
+  min-width: 0;
+}
+@media (max-width: 520px) {
+  .password-page {
+    margin-top: 24px;
+    padding: 20px;
+  }
+  .heading-action > .toolbar-group {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .heading-action > .toolbar-group > .button {
+    flex: 1;
+  }
+  .test-picker-row {
+    padding: 13px;
+  }
+  .credential-box {
+    padding: 16px;
+  }
+  .credential-box input {
+    font-size: 0.8125rem;
+  }
+  .form-stack .modal-actions {
+    margin-top: 10px;
+  }
+}

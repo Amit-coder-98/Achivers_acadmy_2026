@@ -1,0 +1,83 @@
+ACHIVERS ACADEMY - CONNECTED WEBSITE
+
+REQUIREMENTS
+Install Node.js 24 (includes npm) and Python 3.10 or newer.
+Tested with Node.js 24.13.0 and Python 3.10.9.
+
+Open a terminal in the extracted project folder containing package.json.
+
+FIRST-TIME INSTALL:
+
+  npm run setup
+
+START BOTH THE WEBSITE AND API:
+
+  npm run dev
+
+EXPLICIT LOCAL MOCK MODE WHILE ATLAS NETWORK ACCESS IS PENDING:
+
+  npm run dev:local
+
+Website: http://127.0.0.1:5173
+API documentation: http://127.0.0.1:8000/docs
+Press Ctrl+C to stop both services.
+
+TEST THE IMPORTED FULL QUESTION PAPERS (Atlas required for first preparation):
+
+  npm run dev:qa
+
+This creates/reuses a separate local preview with ten 100-question papers.
+Normal restarts open the saved copy without contacting Atlas.
+Wait for "Testing preview is ready" and keep the terminal open.
+If it reports "already running", open the website; no second server was started.
+No manual Python environment activation is needed.
+Student tester: student.preview / Student@12345
+Teacher tester: teacher.preview / Teacher@12345
+Look for the Testing preview notice. Test results stay in the preview database.
+The original Atlas drafts and question-review flags are unchanged.
+To sync later Atlas changes, stop the preview with Ctrl+C, then run:
+  npm run dev:qa -- --refresh
+Changed source content creates a new copy; previous databases/results remain.
+See docs/TEST_EXISTING_QUESTIONS.md for the manual test checklist.
+See docs/QUESTION_BANK_REVIEW_2026-12-13.md for remaining author corrections.
+
+DEVELOPMENT LOGIN ACCOUNTS
+
+Student:
+  Username: student.demo
+  Password: Student@12345
+
+Teacher:
+  Username: teacher.shreya
+  Password: Teacher@12345
+
+Other seeded teachers: teacher.anil and teacher.meera (same development password).
+Demo buttons on the login screen can fill these details.
+
+Sample questions and student records are provided for development.
+New enrollments, payments, subscriptions, answers and results are saved in the database.
+Student accounts created by a teacher receive a one-time temporary password.
+
+STORAGE
+By default, SQLite is used locally; no external database account is required.
+Data survives restarts in backend/data/academy.sqlite3.
+MongoDB configuration and production setup are explained in README.md.
+Atlas network access and verification steps: docs/ATLAS_SETUP.md.
+Check the private configured Atlas connection without changing records:
+  backend\.venv\Scripts\python.exe backend/scripts/check_database.py
+Database readiness: http://127.0.0.1:8000/api/v1/ready
+
+OPTIONAL CHECKS
+
+  npm test
+  npm run build
+  backend\.venv\Scripts\python.exe -m pytest -q backend/tests -c backend/pytest.ini
+
+node_modules, .venv, generated builds, local databases, signing keys and .env files
+should not be included when sharing the source ZIP. The setup command recreates
+dependencies; the backend prepares development sample data on first start.
+
+The full teacher-reviewed question bank, backup/restore, visual QA, deployment,
+load tests and pilot approvals remain release work. See README.md.
+See TEAM_HANDOFF.md for completed work, remaining tasks and instructions for
+collecting the original DOCX files from Drive and importing reviewed questions.
