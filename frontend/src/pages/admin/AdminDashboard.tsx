@@ -23,7 +23,7 @@ export default function AdminDashboard() {
   const currentQuestions = questions.filter((question) => !question.archived)
   const reviewed = currentQuestions.filter((question) => question.reviewed).length
   const needsReview = currentQuestions.length - reviewed
-  const published = tests.filter((test) => test.status === 'PUBLISHED').length
+  const published = tests.filter((test) => test.status === 'PUBLISHED' && !test.superseded).length
   const readiness = currentQuestions.length ? (reviewed / currentQuestions.length) * 100 : 0
   const renewals = [...students]
     .filter((student) => student.status === 'Active' && student.expires)

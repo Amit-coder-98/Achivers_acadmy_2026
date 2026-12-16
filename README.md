@@ -4,7 +4,7 @@ A connected React and FastAPI application based on [the master development plan]
 
 For the current completion status, remaining launch work and DOCX-to-CSV content instructions, start with [the team handoff](TEAM_HANDOFF.md).
 
-**Live website:** **https://achivers-academy.onrender.com**. Responsive device layouts, removal of demo login shortcuts, administrator-chosen student passwords and a one-click credential-sharing message are deployed on Render Free. The separate `achivers_academy` Atlas database contains the three requested real admins and draft question bank, without demo users. The Docker build, Linux CI, public HTTPS logins and browser checks passed. Teachers must review and publish the papers before students can attempt them. See [deployment details](docs/DEPLOY_RENDER.md) and [verification](docs/PRODUCTION_CHECKS_2026-12-13.md). Private passwords remain locally under ignored `backend/data/production/`.
+**Live website:** **https://achivers-academy.onrender.com**. Responsive device layouts, removal of demo login shortcuts, administrator-chosen student passwords and a one-click credential-sharing message are deployed on Render Free. The separate `achivers_academy` Atlas database contains the three requested real admins, with no demo users. All ten supplied papers are now published at the owner's request: **1,000 test question slots using 993 unique questions**. The accidentally archived question was restored. See [publication and remaining source corrections](docs/CONTENT_PUBLICATION_2026-12-16.md), [deployment details](docs/DEPLOY_RENDER.md) and [verification](docs/PRODUCTION_CHECKS_2026-12-13.md). Private passwords remain locally under ignored `backend/data/production/`.
 
 The active Atlas account uses **MITvpu** with `achivers_academy_dev`. The revised 13 December bank is imported: **1,000 placements, 993 selected distinct questions and ten full DRAFT tests**, awaiting review. Five corrected questions use new versions; historical content is retained. See [the current import report](docs/CONTENT_IMPORT_2026-12-13.md), [remaining author corrections](docs/QUESTION_BANK_REVIEW_2026-12-13.md) and [Atlas configuration](docs/ATLAS_SETUP.md). Earlier checks are in [the test report](docs/TEST_REPORT_2026-12-12.md).
 
@@ -170,7 +170,7 @@ scripts/               Cross-platform installation and development startup
 
 ## Remaining release work
 
-- Teacher-review the imported DOCX bank, approve/correct the logged draft repairs and publish the full test drafts. The local fixture seed remains sample data.
+- Resolve the imported bank's logged source issues and proposed repairs, then publish corrected question/test versions. The ten supplied papers are already published at the owner's request; the local fixture seed remains development sample data.
 - Complete backup/restore and capacity validation on Atlas. The separate production database is deployed; earlier concurrency/scoring checks used development or isolated test data.
 - Expand accessibility, physical device and slow/disconnected-network acceptance with the academy team. Six emulated device sizes and the public login flow have passed browser checks.
 - Complete expected-volume load testing, backup/restore, teacher policy approvals and pilot acceptance from the master plan.

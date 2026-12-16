@@ -35,7 +35,7 @@ The student account form requires a name, username, an initial password of at le
 
 ## Content publication
 
-The source bank still needs teacher approval. The production copy retains the existing unreviewed status and ten drafts. Teachers can correct/review questions, create a new full test version using the current question versions and publish after the 100-question validation passes. Students see published papers only.
+All ten supplied papers were published on 16 December at the owner's explicit request: 1,000 test question slots using 993 unique current questions. The accidental archive was restored. See [the publication report](CONTENT_PUBLICATION_2026-12-16.md). Teachers should resolve the remaining source corrections, create new full test versions using corrected question versions and publish after the 100-question validation passes. Existing attempts retain the content used when they started.
 
 See [the author correction list](QUESTION_BANK_REVIEW_2026-12-13.md). The outstanding paraphrased pairs and incomplete/ambiguous Maths questions were not silently approved or published during deployment preparation.
 

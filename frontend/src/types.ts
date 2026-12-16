@@ -28,6 +28,7 @@ export interface TestInfo {
   questionIds?: string[]
   status?: 'DEMO' | 'DRAFT' | 'PUBLISHED'
   demo?: boolean
+  superseded?: boolean
 }
 export interface Draft {
   id: string

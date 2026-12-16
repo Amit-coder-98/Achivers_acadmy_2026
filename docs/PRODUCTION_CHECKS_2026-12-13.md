@@ -1,5 +1,7 @@
 # Responsive production deployment: verification
 
+**Later 16 December update:** All ten supplied papers were published at the owner's request, with 1,000 test question slots using 993 unique current questions. The accidental archive was restored and source order reconciled while preserving the existing attempt. Student visibility and ten in-memory exam starts passed. The updated frontend suite passed 59 tests and its production build. See [the publication report and remaining content corrections](CONTENT_PUBLICATION_2026-12-16.md). Earlier draft-state inventories below are historical.
+
 The application is live at **https://achivers-academy.onrender.com** on Render's Free Docker service, backed by the separate production Atlas database. The remote Docker build, database readiness, HTTPS authentication and compiled browser assets were verified on 13 December 2026. Content approval and pilot acceptance remain separate launch steps.
 
 **16 December handover recheck:** Public login, process health and MongoDB readiness returned HTTP 200. A read-only production inventory found 3 real admins (all still require a first password change), no students/demo users/attempts, 993 questions, no reviewed questions and ten draft papers with none published. No passwords or content were changed. See [the handover checklist](../TEAM_HANDOFF.md).

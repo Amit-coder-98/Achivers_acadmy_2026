@@ -239,7 +239,13 @@ export function Payments() {
 }
 
 export function QuestionBank() {
-  const { questions, refresh } = useAdminData()
+  const { questions, tests, refresh } = useAdminData()
+  const publishedTests = tests.filter((test) => test.status === 'PUBLISHED' && !test.superseded)
+  const publishedSlots = publishedTests.reduce(
+    (total, test) => total + (test.questionIds?.length ?? test.questionCount ?? 0),
+    0,
+  )
+  const uniqueQuestions = questions.filter((question) => !question.archived).length
   const [search, setSearch] = useState(''),
     [subject, setSubject] = useState('all'),
     [page, setPage] = useState(1)
@@ -365,8 +371,8 @@ export function QuestionBank() {
       <div className="metric-grid collection-metrics">
         <MetricCard
           icon={BookOpen}
-          label="Available questions"
-          value={questions.filter((question) => !question.archived).length}
+          label="Unique questions"
+          value={uniqueQuestions}
         />
         <MetricCard
           icon={Check}
@@ -386,6 +392,14 @@ export function QuestionBank() {
           tone="purple"
           value={questions.filter((question) => question.archived).length}
         />
+      </div>
+      <div className="notice">
+        <FileText size={21} />
+        <p>
+          <strong>{publishedSlots.toLocaleString('en-IN')} published test questions</strong> across{' '}
+          {publishedTests.length} {publishedTests.length === 1 ? 'paper' : 'papers'}. Shared questions
+          count once in the unique question bank and once for each paper that uses them.
+        </p>
       </div>
       <div className="panel">
         <div className="filter-toolbar table-toolbar">
@@ -801,8 +815,8 @@ export function TestManagement() {
       <div className="notice notice-amber">
         <ShieldCheck size={21} />
         <p>
-          Publish a test after selecting <strong>100 distinct, reviewed questions.</strong> Sample
-          tests are labelled below.
+          Published papers are available to active students. Each full paper needs{' '}
+          <strong>100 distinct, reviewed questions.</strong>
         </p>
       </div>
       <div className="panel table-scroll">
@@ -842,8 +856,10 @@ export function TestManagement() {
                   </span>
                 </td>
                 <td>
-                  <Badge tone={test.status === 'PUBLISHED' ? 'green' : 'amber'}>
-                    {test.status === 'DEMO'
+                  <Badge tone={test.superseded ? 'blue' : test.status === 'PUBLISHED' ? 'green' : 'amber'}>
+                    {test.superseded
+                      ? 'Previous version'
+                      : test.status === 'DEMO'
                       ? 'Sample'
                       : test.status === 'PUBLISHED'
                         ? 'Published'

@@ -273,6 +273,31 @@ describe('refresh and empty states', () => {
       await waitFor(() => expect(document.querySelectorAll('tbody tr')).toHaveLength(1))
     },
   )
+  it('distinguishes unique bank questions from published test slots and excludes previous versions', async () => {
+    role = 'admin'
+    fixtures.admin.questions = Array.from({ length: 993 }, (_, index) => ({
+      ...fixtures.admin.questions[0],
+      id: `bank-question-${index}`,
+      reviewed: true,
+      archived: false,
+    }))
+    const published = Array.from({ length: 10 }, (_, index) => ({
+      ...fixtures.admin.tests[0],
+      id: `published-paper-${index}`,
+      status: 'PUBLISHED' as const,
+      questionCount: 100,
+      questionIds: Array.from({ length: 100 }, (_, slot) => `bank-question-${(index * 100 + slot) % 993}`),
+    }))
+    fixtures.admin.tests = [
+      ...published,
+      { ...published[0], id: 'previous-paper', superseded: true },
+      { ...published[0], id: 'draft-paper', status: 'DRAFT' },
+    ]
+    mount('/admin/questions')
+    expect(await screen.findByText('1,000 published test questions')).toBeInTheDocument()
+    expect(screen.getByText(/across 10 papers/)).toBeInTheDocument()
+    expect(screen.getByText('Unique questions').closest('.metric-card')).toHaveTextContent('993')
+  })
   it('opens question preview and test configuration without losing the teacher workspace', async () => {
     const user = userEvent.setup()
     role = 'admin'
