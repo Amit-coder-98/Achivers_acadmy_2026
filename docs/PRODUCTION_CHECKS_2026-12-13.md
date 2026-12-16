@@ -1,6 +1,8 @@
-# Responsive production preparation: verification
+# Responsive production deployment: verification
 
-The production code and clean Atlas database are prepared. Public deployment is not complete until the Render build, database connection and HTTPS sign-in are verified.
+The application is live at **https://achivers-academy.onrender.com** on Render's Free Docker service, backed by the separate production Atlas database. The remote Docker build, database readiness, HTTPS authentication and compiled browser assets were verified on 13 December 2026. Content approval and pilot acceptance remain separate launch steps.
+
+**16 December handover recheck:** Public login, process health and MongoDB readiness returned HTTP 200. A read-only production inventory found 3 real admins (all still require a first password change), no students/demo users/attempts, 993 questions, no reviewed questions and ten draft papers with none published. No passwords or content were changed. See [the handover checklist](../TEAM_HANDOFF.md).
 
 ## Changes
 
@@ -19,10 +21,15 @@ The production code and clean Atlas database are prepared. Public deployment is 
 - All three actual production administrator email/password combinations authenticated successfully with password-change requirements intact. Test sessions were logged out. No administrator password was changed by the verification.
 - Both former teacher and student demo credentials were rejected by the production API. The database was initially verified with zero students, payments, subscriptions, attempts and sessions. Login verification subsequently added revoked test sessions and rate-limit records only.
 - Git staging excludes private environments, generated passwords, local databases, raw DOCX/PDF/ZIP sources, question-bank exports and dependencies. Production credentials and database URI were checked against staged source before publication.
+- [Linux GitHub Actions](https://github.com/Amit-coder-98/Achivers_acadmy_2026/actions/runs/49119750723) passed for application commit `985f7e6`, including clean frontend dependency installation/build/tests and Python 3.13 backend tests. Conditional dependency markers and missing WASM lockfile entries were corrected before deployment.
+- Render's actual Docker build passed and the service reported **Live**. Public `/api/v1/health` confirms production flags, and `/api/v1/ready` confirms MongoDB availability.
+- All three real admins authenticated over the public HTTPS endpoint with Secure, HttpOnly, SameSite=Lax cookies. `/auth/me`, logout and forced-password-change restrictions passed. Demo accounts, unauthenticated admin requests and production API documentation were blocked.
+- Public browser checks at **320, 768 and 1440 pixels** loaded six compiled assets, found no horizontal overflow, JavaScript errors or CSP violations, and confirmed the login has no demo shortcuts. An actual admin sign-in reached the first-password screen. No administrator passwords were changed and no production student/payment records were created during verification.
+- **25 public SPA deep links** returned HTML. Compiled JavaScript/CSS execution was checked in the browser; the development module checker alone does not validate a production bundle graph.
 
-## Remaining hosting and launch steps
+## Remaining launch steps
 
-Connect the prepared GitHub repository to Render, supply private environment values, complete the Docker build and verify the actual public HTTPS address. Atlas may need the Render service's outbound IP ranges added to Network Access. The current computer has Python 3.10 and no Docker installation; Python 3.13 runs in the deployment image/CI, so the remote build/checks remain necessary.
+Each administrator should use their private temporary credentials and choose a permanent password at first sign-in. The private `backend/data/production/ADMIN_LOGINS.txt` includes the live login URL. After content approval, enroll the first real pilot student, copy their sign-in message, and confirm the student's password change, approved test, results and reporting with the academy team. Those account/content changes are deliberately left to their real owners.
 
 The selected question papers are still drafts and questions remain unreviewed. Teachers need to resolve [the outstanding source issues](QUESTION_BANK_REVIEW_2026-12-13.md), review questions and publish full validated papers before students can attempt them in production.
 

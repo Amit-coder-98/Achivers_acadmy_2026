@@ -1,10 +1,24 @@
 # Achivers Academy - team handoff
 
-Prepared: **9 December 2026**  
-Project: MPSC Staff Nurse preparation website  
-Status: **Connected development application; production launch work remains.**
+Updated: **16 December 2026**
 
-**Production setup:** A clean `achivers_academy` database was prepared with the three requested administrators and the selected draft content. Demo people/fees/attempts were not copied. Responsive layouts, custom initial student passwords and **Copy sign-in details** are implemented. Login demo shortcuts are removed in every mode. Deployment files are prepared for a free Render service; the public deployment still needs hosting sign-in, build and HTTPS verification. See [the deployment guide](docs/DEPLOY_RENDER.md). Passwords and hosting secrets are private local files and are not included in a source ZIP. Current verification: 55 backend tests, 58 frontend tests, three startup checks, the build and six device sizes; see [the production checks](docs/PRODUCTION_CHECKS_2026-12-13.md).
+Project: MPSC Staff Nurse preparation website  
+Status: **Live Free deployment verified; content publication and pilot acceptance remain.**
+
+**Production setup:** **https://achivers-academy.onrender.com** is live on Render Free. The clean `achivers_academy` database contains the three requested administrators and selected draft content. Demo people/fees/attempts were not copied. Responsive layouts, custom initial student passwords and **Copy sign-in details** are deployed; login demo shortcuts are removed. Source is pushed to [the team repository](https://github.com/Amit-coder-98/Achivers_acadmy_2026). Linux CI, the Render Docker build, MongoDB readiness, all three public admin logins and public browser checks passed. Local verification includes 55 backend tests, 58 frontend tests, three startup checks and six viewport sizes. See [production checks](docs/PRODUCTION_CHECKS_2026-12-13.md) and [deployment/Free limits](docs/DEPLOY_RENDER.md). The private local `backend/data/production/ADMIN_LOGINS.txt` contains each admin's temporary password and live login URL; share individually. Secrets, original DOCX/ZIP files, question exports and dependencies are excluded from Git.
+
+## Handover checklist — 16 December 2026
+
+**Ready for team and administrator handover.** The public login, process health and MongoDB readiness checks returned HTTP 200. A read-only production inventory confirmed **3 admins awaiting their first password change, 0 students, 0 demo users, 993 questions, 0 reviewed questions, 10 draft tests, 0 published tests and 0 attempts**. This inventory did not change any accounts or content.
+
+1. Give the receiving team access to the GitHub repository, Render service and Atlas project through each service's account/team controls. Confirm who owns deployment, database support and student support; account ownership/access transfer has not been performed by this checklist.
+2. Share each admin's own entry from the private local `backend/data/production/ADMIN_LOGINS.txt`. Each admin signs in at **https://achivers-academy.onrender.com/login** and chooses a permanent password. Keep infrastructure secrets separate from the admin password sheet.
+3. Have teachers resolve [the source correction list](docs/QUESTION_BANK_REVIEW_2026-12-13.md), review the questions and publish validated full papers in the admin panel. There are currently no published papers available to students.
+4. Enroll a real pilot student from **Students**, choose the initial password, record verified offline payment/access details, and use **Copy sign-in details**. Confirm the shared message contains the live URL, username and password; the student must change it at first sign-in.
+5. With an approved paper, confirm student start/save/resume/submit, history/performance and the admin's student result/payment reports. Record the academy's acceptance before wider enrollment.
+6. Assign backup/restore, monitoring and support ownership. Render Free sleeps after inactivity and may take time to wake; use the [documented limits](docs/DEPLOY_RENDER.md) when scheduling the pilot.
+
+Deliverables are the repository, this handoff, [deployment instructions](docs/DEPLOY_RENDER.md), [verification report](docs/PRODUCTION_CHECKS_2026-12-13.md) and the private administrator credentials shared individually. Original source documents stay with the content team. Content approval, account-access transfer, backup restoration, expected-volume testing and pilot acceptance are still open.
 
 **13 December update:** The revised DOCX ZIP is imported into Atlas: five question versions replaced the five source positions, 988 distinct records were reused, and four full v3 drafts were created. All 1,000 placements and 30 isolated scoring scenarios passed. The author still needs to address 19 paraphrased/repeated-problem pairs and incomplete/ambiguous source questions. Send [the correction list](docs/QUESTION_BANK_REVIEW_2026-12-13.md); see [the revision import report](docs/CONTENT_IMPORT_2026-12-13.md). No full tests were published.
 
@@ -45,11 +59,11 @@ The historical baseline below was recorded on **5 December 2026**. Current 12 De
 - 37 route/interaction checks passed with captured development API responses; these are part of the frontend coverage, not an additional 37 unique tests.
 - 25 SPA deep links and 44 served JavaScript/import URLs passed resource checks.
 
-These results do not establish production capacity or visual approval. Desktop/mobile visual QA, backup restoration, load testing and pilot approval remain outstanding. Packaging checks on 9 December verify archive contents and integrity; they do not repeat the application suites.
+These historical results do not establish production capacity. Current browser/device verification is recorded above; backup restoration, expected-volume load testing, broader accessibility/physical-device acceptance and academy pilot approval remain outstanding. Packaging checks on 9 December verify archive contents and integrity; they do not repeat the application suites.
 
 ## 3. Install and run after extracting
 
-Install Node.js 24 (with npm) and Python. The recorded development environment was Node.js 24.13.0, npm 11.6.2 and Python 3.10.9. A supported Python runtime must be selected and validated before production; the current CI configuration still uses 3.10.
+Install Node.js 24 (with npm) and Python. The recorded Windows development environment was Node.js 24.13.0, npm 11.6.2 and Python 3.10.9. The deployed Docker image and successful Linux CI use Python 3.13.
 
 Open PowerShell inside the extracted `Achivers-Academy` folder, where `package.json` is located:
 
@@ -130,15 +144,15 @@ Adding the original questions alone does **not** finish production readiness.
 | --- | --- | --- |
 | 1 | Review the imported bank, approve/correct proposed repairs and source repetitions, then publish approved full tests. The initial DOCX import is complete. | Content team + teachers |
 | 1 | Confirm the official syllabus, question language, exam duration/marking and test distribution. Approve subscription expiry, retakes, payment/refund and correction policies. | Academy owner + teachers |
-| 1 | Provision a separate clean production database, disable demo seeding, issue private credentials/signing secrets, and create the three real teacher accounts. Do not copy development payment/student fixtures into production. | Backend / operations |
-| 1 | Configure hosting, HTTPS, allowed origins, secure cookies, service restart/supervision and a deployment rollback procedure. | Backend / operations |
+| 1 | Each real administrator should change their temporary password, review/publish content, then enroll the first pilot student and confirm the shared credentials and student workflow. The clean production database and three admins are already deployed. | Academy admins + QA |
+| 1 | Rehearse code rollback using a prior successful Render deployment. Hosting, HTTPS, origins, secure cookies and readiness checks are configured and verified. A code rollback does not undo database content changes. | Backend / operations |
 | 1 | Schedule database backups with retention and successfully test restoration. | Database owner |
 | 1 | Test expected peak login, answer-save and submission traffic; review runtime/dependency support, password-hashing concurrency, session/rate-limit cleanup and concurrent multi-tab refresh behavior. | Backend + QA |
-| 1 | Visually test desktop/mobile layouts, keyboard navigation, accessibility and slow/disconnected network recovery across student and teacher pages. | Frontend + QA |
+| 1 | Extend the completed six-size browser checks with keyboard/accessibility, physical devices and slow/disconnected network acceptance. | Frontend + QA |
 | 1 | Add monitoring, useful error logs, database readiness/uptime alerts and support ownership. | Operations |
 | 1 | Run a teacher/student pilot, resolve defects and record launch approval. | Whole team |
 | 2 | Add server-side filtering/pagination and focused queries for larger admin datasets; current client snapshots need capacity validation. | Backend + frontend |
-| 2 | Put the source in the team's repository and run the included CI workflow after updating/validating the chosen runtime. | Engineering |
+| 2 | Keep GitHub CI green on future changes and check the deployed commit/readiness after automatic Render deployments. Initial source publication and Python 3.13 CI are complete. | Engineering |
 
 Manual verified offline payments are already the V1 workflow. A payment gateway, live classes or a separate mobile app can be planned later if required.
 

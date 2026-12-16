@@ -4,7 +4,7 @@ A connected React and FastAPI application based on [the master development plan]
 
 For the current completion status, remaining launch work and DOCX-to-CSV content instructions, start with [the team handoff](TEAM_HANDOFF.md).
 
-**Production preparation:** Responsive device layouts, removal of demo login shortcuts, administrator-chosen student passwords and a one-click credential-sharing message are implemented. A separate `achivers_academy` Atlas database contains the three requested real admins and the draft question bank, without demo users. Render Docker/Blueprint files are ready; hosting account sign-in, the remote build and public HTTPS verification remain deployment steps. Follow [the deployment guide](docs/DEPLOY_RENDER.md). Private passwords are stored locally under ignored `backend/data/production/`.
+**Live website:** **https://achivers-academy.onrender.com**. Responsive device layouts, removal of demo login shortcuts, administrator-chosen student passwords and a one-click credential-sharing message are deployed on Render Free. The separate `achivers_academy` Atlas database contains the three requested real admins and draft question bank, without demo users. The Docker build, Linux CI, public HTTPS logins and browser checks passed. Teachers must review and publish the papers before students can attempt them. See [deployment details](docs/DEPLOY_RENDER.md) and [verification](docs/PRODUCTION_CHECKS_2026-12-13.md). Private passwords remain locally under ignored `backend/data/production/`.
 
 The active Atlas account uses **MITvpu** with `achivers_academy_dev`. The revised 13 December bank is imported: **1,000 placements, 993 selected distinct questions and ten full DRAFT tests**, awaiting review. Five corrected questions use new versions; historical content is retained. See [the current import report](docs/CONTENT_IMPORT_2026-12-13.md), [remaining author corrections](docs/QUESTION_BANK_REVIEW_2026-12-13.md) and [Atlas configuration](docs/ATLAS_SETUP.md). Earlier checks are in [the test report](docs/TEST_REPORT_2026-12-12.md).
 
@@ -31,7 +31,7 @@ To test the full papers before teacher approval, run **`npm run dev:qa`**. It op
 
 ## Development accounts
 
-These accounts are seeded only when `SEED_DEMO=true`, which is the local development default. The login page's demo buttons fill the credentials; click **Sign in** to authenticate against the API.
+These accounts are seeded only when `SEED_DEMO=true`, which is the local development default. Enter them manually for local testing. The login has no demo buttons, and these accounts are absent from production.
 
 | Role | Username | Development password |
 | --- | --- | --- |
@@ -61,7 +61,7 @@ The dashboard and account pages show each signed-in user's own data. Expired sub
 
 The student and teacher workspaces use a full-width layout with a navy-and-gold top navigation, concise page titles, clearer typography, visual metrics and responsive cards. All workspace sections, settings and support are available in the top navigation; on smaller screens the navigation row scrolls horizontally. Students have an illustrated practice entry, subject coverage cards, a weekly activity chart and recent-result links. Teachers have student/access metrics, content-review readiness, renewal links and direct management actions. Counts and charts use authenticated academy records; decorative illustrations contain no fabricated statistics.
 
-Question lists use compact previews with the full question available through the preview action. Test preparation retains scoring, deadline and offline-save instructions. The styles include mobile layouts, keyboard focus states and reduced-motion support. Production compilation and existing interaction tests are checked; a visual desktop/mobile browser pass remains outstanding because browser access was blocked during this refinement.
+Question lists use compact previews with the full question available through the preview action. Test preparation retains scoring, deadline and offline-save instructions. The styles include mobile layouts, keyboard focus states and reduced-motion support. Browser checks cover six viewport sizes from 320 to 1920 pixels across public, student, exam and admin routes. The actual public login and first-password flow were also verified in a browser.
 
 ## Storage and configuration
 
@@ -88,7 +88,7 @@ ALLOWED_ORIGINS=https://<your-website-host>
 
 Production configuration refuses to start with demo seeding enabled, without MongoDB, or without a sufficient signing secret. Use a separate database from the development seed. No credentials or MongoDB URI belong in frontend `VITE_*` variables.
 
-The frontend uses `/api/v1` by default. Vite forwards these requests to FastAPI during development. After `npm run build`, FastAPI can also serve the compiled frontend directly at `http://127.0.0.1:8000`, including SPA routes, for local testing. Real hosting needs HTTPS and an approved same-origin API route so secure session cookies work reliably. Hosting has not been configured or published.
+The frontend uses `/api/v1` by default. Vite forwards these requests to FastAPI during development. After `npm run build`, FastAPI can also serve the compiled frontend directly at `http://127.0.0.1:8000`, including SPA routes, for local testing. The deployed Render service serves the frontend and API at one HTTPS origin with secure session cookies. Its Docker image and GitHub CI use Python 3.13.
 
 ### Provision the three real teachers
 
@@ -129,7 +129,7 @@ With the development services running, verify deep links and the complete served
 backend\.venv\Scripts\python.exe scripts/check_frontend.py
 ```
 
-The latest check passed 25 SPA deep links and 44 JavaScript/import URLs, including the chart module, after running tests and a production build. This checks served resources; the route tests check rendering. Visual browser approval is still outstanding because the browser connector is unavailable.
+Development resource checks passed 25 SPA deep links and 44 JavaScript/import URLs, including the chart module. Public deployment checks separately verified 25 deep links and executed compiled assets in a browser. Device checks cover six viewport sizes; physical device and academy pilot acceptance remain useful before opening enrollment broadly.
 
 To repeat route checks using the development API's actual response shapes:
 
@@ -171,9 +171,9 @@ scripts/               Cross-platform installation and development startup
 ## Remaining release work
 
 - Teacher-review the imported DOCX bank, approve/correct the logged draft repairs and publish the full test drafts. The local fixture seed remains sample data.
-- Complete backup/restore and capacity validation on Atlas before production. Network access, authentication, indexes, transactions, concurrent saves, scoring and restart persistence have passed against `achivers_academy_dev`; a separate production database is still required.
-- Run an actual desktop/mobile visual pass. The browser preview connector was unavailable, so visual browser QA is not claimed.
-- Complete expected-volume load testing, backup/restore, production deployment, teacher policy approvals and pilot acceptance from the master plan.
+- Complete backup/restore and capacity validation on Atlas. The separate production database is deployed; earlier concurrency/scoring checks used development or isolated test data.
+- Expand accessibility, physical device and slow/disconnected-network acceptance with the academy team. Six emulated device sizes and the public login flow have passed browser checks.
+- Complete expected-volume load testing, backup/restore, teacher policy approvals and pilot acceptance from the master plan.
 - Extend large-dataset reporting to server-driven paging and date ranges; current administration screens load the academy snapshot and paginate/filter it in the client.
 
-This is a working local development build with mock seed content, not a claim of production launch readiness.
+The Free deployment is available for initial admin setup and a controlled pilot after content publication. Render sleeps after inactivity; continuous exam availability and production capacity have not been certified.
